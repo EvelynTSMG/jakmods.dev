@@ -2837,7 +2837,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Fricked/releases/download/v1.0.3/macos-intel-v1.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 456,
+            "windows": 457,
             "linux": 46,
             "macos": 35
           }
@@ -3108,7 +3108,7 @@
             "macos": "https://github.com/EvelynTSMG/Jak-EveBase/releases/download/v0.1.2/macos-intel-v0.1.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1964,
+            "windows": 1966,
             "linux": 369,
             "macos": 36
           }
@@ -3888,8 +3888,8 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1338,
-            "linux": 136,
+            "windows": 1346,
+            "linux": 137,
             "macos": 22
           }
         },
@@ -4293,7 +4293,7 @@
             "macos": "https://github.com/narramoment/ArchipelaGOAL-II/releases/download/v1.2.1/macos-intel-v1.2.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 50,
+            "windows": 52,
             "linux": 4,
             "macos": 1
           }
@@ -4678,7 +4678,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.1.1/macos-intel-v3.1.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 188,
+            "windows": 191,
             "linux": 11,
             "macos": 2
           }
@@ -4699,7 +4699,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.1.0/macos-intel-v3.1.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 19,
+            "windows": 20,
             "linux": 1,
             "macos": 1
           }
@@ -6882,8 +6882,8 @@
             "macos": "https://github.com/RealOfficialKraken/pre-release--Jak3HMPlus/releases/download/v1.0.2/macos-intel-v1.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1399,
-            "linux": 192,
+            "windows": 1400,
+            "linux": 193,
             "macos": 16
           }
         },
@@ -7685,7 +7685,7 @@
             "macos": "https://github.com/RealOfficialKraken/roguelikejakii/releases/download/v0.0.54/macos-intel-v0.0.54.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1620,
+            "windows": 1622,
             "linux": 238,
             "macos": 26
           }
@@ -9933,7 +9933,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-SC/releases/download/v1.6.5/macos-intel-v1.6.5.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 303,
+            "windows": 304,
             "linux": 48,
             "macos": 21
           }
@@ -12114,7 +12114,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 745,
+            "windows": 746,
             "linux": 100,
             "macos": 0
           }
@@ -12519,7 +12519,7 @@
             "macos": "https://github.com/Cuttlefishthesage/LL-OpenGOAL-ModBase/releases/download/v4.3.4/macos-intel-v4.3.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1771,
+            "windows": 1773,
             "linux": 279,
             "macos": 68
           }
@@ -12736,7 +12736,7 @@
             "macos": "https://github.com/Cuttlefishthesage/ErodedCoast/releases/download/v5.0.3/macos-intel-v5.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2120,
+            "windows": 2121,
             "linux": 340,
             "macos": 75
           }
@@ -13070,5 +13070,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-11-29T23:19:04.472Z"
+  "lastUpdated": "2026-11-30T04:29:09.106Z"
 }
